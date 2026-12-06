@@ -170,3 +170,22 @@ Representa a variação percentual da população entre os dois períodos, consi
 `Crescimento percentual = ((População 2022 / População 2010) - 1) × 100`
 
 Os cálculos foram realizados considerando os valores populacionais consolidados dos municípios analisados.
+
+## Status do projeto
+
+<escape>### </escape>Etapas concluídas
+
+- [x] Coleta e importação dos dados do IBGE.
+- [x] Criação e organização das tabelas no SQL Server.
+- [x] Tratamento e validação dos dados.
+- [x] Consolidação da população municipal de 2010 e 2022.
+- [x] Cálculo dos indicadores gerais da Região Sudeste.
+- [x] Documentação inicial do projeto no GitHub.
+
+<escape>### </escape>Próximas etapas
+
+- [ ] Desenvolver consultas SQL para análise por estado e município.
+- [ ] Identificar municípios com maior crescimento e redução populacional.
+- [ ] Construir dashboard interativo no Power BI.
+- [ ] Documentar as consultas e os resultados das análises.
+- [ ] Publicar os arquivos finais no GitHub.
