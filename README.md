@@ -15,3 +15,18 @@ O desenvolvimento envolve a organização, o tratamento, a integração e a vali
 - **SQL Server Management Studio (SSMS):** execução dos comandos SQL e gerenciamento do banco de dados.
 - **Microsoft Excel:** apoio na preparação e conferência dos arquivos de dados.
 - **GitHub:** versionamento e documentação do projeto.
+
+## Fonte dos dados
+
+Os dados utilizados neste projeto foram obtidos por meio do Instituto Brasileiro de Geografia e Estatística (IBGE).
+
+Foram utilizadas duas bases de dados:
+
+- **População dos municípios em 2022:** contém os valores populacionais dos municípios brasileiros, conforme os dados do Censo Demográfico de 2022.
+- **Variação populacional absoluta (2010–2022):** contém a diferença absoluta da população municipal entre os Censos de 2010 e 2022.
+
+A população de 2010 foi reconstruída por meio da seguinte operação:
+
+**População 2010 = População 2022 − Variação populacional (2010–2022)**
+
+Os valores negativos de variação foram preservados, pois representam municípios que apresentaram redução populacional no período.
