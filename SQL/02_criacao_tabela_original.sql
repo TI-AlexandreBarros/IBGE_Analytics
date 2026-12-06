@@ -8,8 +8,8 @@ GO
 
 CREATE TABLE dbo.IBGE_Populacao_2022_Original
 (
-    Municipio NVARCHAR(50) NOT NULL,
-    UF NVARCHAR(50) NOT NULL,
-    Populacao_2022 INT NOT NULL
+Municipio NVARCHAR(50) NOT NULL,
+UF NVARCHAR(50) NOT NULL,
+Populacao_2022 INT NOT NULL
 );
 GO
