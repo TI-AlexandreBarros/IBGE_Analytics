@@ -30,3 +30,18 @@ A população de 2010 foi reconstruída por meio da seguinte operação:
 **População 2010 = População 2022 − Variação populacional (2010–2022)**
 
 Os valores negativos de variação foram preservados, pois representam municípios que apresentaram redução populacional no período.
+
+## Abrangência da análise
+
+O projeto contempla os municípios dos quatro estados que compõem a Região Sudeste do Brasil:
+
+| Estado | Sigla |
+|---|---|
+| Espírito Santo | ES |
+| Minas Gerais | MG |
+| Rio de Janeiro | RJ |
+| São Paulo | SP |
+
+**Total de municípios analisados:** 1.668.
+
+**Período de comparação:** 2010 a 2022.
