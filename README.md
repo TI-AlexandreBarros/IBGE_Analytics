@@ -142,3 +142,31 @@ A distribuição populacional dos municípios analisados por estado apresentou o
 | **Total** | **1.668** | **84.840.113** |
 
 Os resultados demonstram a distribuição da população entre os quatro estados da Região Sudeste, permitindo comparar a participação de cada estado no total populacional regional.
+
+## Metodologia de cálculo
+
+### População de 2010
+
+A população de 2010 foi calculada utilizando a população de 2022 e a variação populacional absoluta informada pelo IBGE.
+
+**Fórmula:**
+
+`População 2010 = População 2022 - Variação populacional (2010–2022)`
+
+### Crescimento populacional absoluto
+
+Representa a diferença entre a população de 2022 e a população de 2010.
+
+**Fórmula:**
+
+`Crescimento absoluto = População 2022 - População 2010`
+
+### Crescimento populacional percentual
+
+Representa a variação percentual da população entre os dois períodos, considerando 2010 como base de comparação.
+
+**Fórmula:**
+
+`Crescimento percentual = ((População 2022 / População 2010) - 1) × 100`
+
+Os cálculos foram realizados considerando os valores populacionais consolidados dos municípios analisados.
