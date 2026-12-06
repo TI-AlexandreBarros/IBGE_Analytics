@@ -45,3 +45,20 @@ O projeto contempla os municípios dos quatro estados que compõem a Região Sud
 **Total de municípios analisados:** 1.668.
 
 **Período de comparação:** 2010 a 2022.
+
+## Estrutura do banco de dados
+
+O banco de dados utilizado no projeto foi denominado `IBGE_Analytics`.
+
+Foram criadas seis tabelas para organizar as etapas de armazenamento, preparação, tratamento e consolidação dos dados.
+
+| Tabela | Finalidade |
+|---|---|
+| `IBGE_Populacao_2022_Original` | Armazenar os dados originais de população de 2022. |
+| `STG_Populacao_2022` | Armazenar os dados de população de 2022 em estrutura de preparação. |
+| `STG_Variacao_2010_2022` | Armazenar os dados de variação populacional entre 2010 e 2022. |
+| `STG_Populacao_Sudeste_2022` | Armazenar os dados de 2022 filtrados para os estados do Sudeste. |
+| `STG_Populacao_Sudeste_2010` | Armazenar a população de 2010 calculada para os municípios do Sudeste. |
+| `FT_Populacao_Municipios` | Consolidar os dados de população de 2010 e 2022 para análise. |
+
+A tabela `FT_Populacao_Municipios` representa a base final utilizada nas análises, contendo município, UF, população de 2010 e população de 2022.
