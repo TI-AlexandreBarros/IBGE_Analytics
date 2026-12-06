@@ -6,10 +6,7 @@
 USE IBGE_Analytics;
 GO
 
-SELECT
-    Municipio,
-    UF,
-    Populacao_2022
+SELECT Municipio, UF, Populacao_2022
 INTO dbo.STG_Populacao_Sudeste_2022
 FROM dbo.STG_Populacao_2022
 WHERE UF IN ('ES', 'MG', 'RJ', 'SP');
