@@ -104,3 +104,27 @@ A análise consolidada dos municípios da Região Sudeste apresentou os seguinte
 Entre 2010 e 2022, a Região Sudeste apresentou crescimento populacional absoluto de 4.475.703 habitantes, equivalente a aproximadamente 5,57% em relação à população de 2010.
 
 Esses resultados representam o panorama geral da região e servirão como referência para análises mais detalhadas por estado e município.
+
+## Consultas SQL
+
+O SQL Server foi utilizado para realizar consultas e extrações de dados com o objetivo de validar as informações e produzir indicadores populacionais.
+
+As consultas do projeto contemplam:
+
+- Contagem de municípios analisados.
+- Soma da população em 2010 e 2022.
+- Cálculo do crescimento populacional absoluto.
+- Cálculo do crescimento populacional percentual.
+- Comparação dos indicadores entre os estados da Região Sudeste.
+- Identificação dos municípios com maior crescimento e redução populacional.
+
+As consultas foram desenvolvidas utilizando recursos SQL, como:
+
+- `SELECT`
+- `WHERE`
+- `GROUP BY`
+- `ORDER BY`
+- `JOIN`
+- `COUNT()`
+- `SUM()`
+- `CAST()`
