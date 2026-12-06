@@ -128,3 +128,17 @@ As consultas foram desenvolvidas utilizando recursos SQL, como:
 - `COUNT()`
 - `SUM()`
 - `CAST()`
+
+## Resultados por estado — População em 2022
+
+A distribuição populacional dos municípios analisados por estado apresentou os seguintes resultados:
+
+| Estado | Municípios | População em 2022 |
+|---|---:|---:|
+| Espírito Santo (ES) | 78 | 3.833.712 |
+| Minas Gerais (MG) | 853 | 20.539.989 |
+| Rio de Janeiro (RJ) | 92 | 16.055.174 |
+| São Paulo (SP) | 645 | 44.411.238 |
+| **Total** | **1.668** | **84.840.113** |
+
+Os resultados demonstram a distribuição da população entre os quatro estados da Região Sudeste, permitindo comparar a participação de cada estado no total populacional regional.
