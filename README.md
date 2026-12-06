@@ -62,3 +62,27 @@ Foram criadas seis tabelas para organizar as etapas de armazenamento, preparaç�
 | `FT_Populacao_Municipios` | Consolidar os dados de população de 2010 e 2022 para análise. |
 
 A tabela `FT_Populacao_Municipios` representa a base final utilizada nas análises, contendo município, UF, população de 2010 e população de 2022.
+
+## Tratamento e validação dos dados
+
+Durante a preparação da base, foram realizadas as seguintes etapas:
+
+1. Importação dos dados originais de população de 2022.
+2. Transferência dos dados para uma tabela de preparação (`STG_Populacao_2022`).
+3. Importação da base de variação populacional entre 2010 e 2022.
+4. Verificação de registros duplicados utilizando município e UF como chave de identificação.
+5. Verificação de valores nulos e inconsistências nos dados.
+6. Filtragem dos municípios pertencentes à Região Sudeste.
+7. Cálculo da população de 2010 a partir dos dados de 2022 e da variação populacional.
+8. Integração das informações de 2010 e 2022 na tabela final `FT_Populacao_Municipios`.
+
+### Validações realizadas
+
+- 5.570 registros na base nacional de população de 2022.
+- 5.570 registros na base nacional de variação populacional.
+- 5.570 combinações únicas de município e UF na base de variação.
+- 1.668 municípios na base consolidada da Região Sudeste.
+- Nenhum valor nulo nas colunas de população da tabela final.
+- Nenhuma população negativa na tabela final.
+
+Os valores negativos da variação populacional foram mantidos, pois representam reduções reais de população entre os dois censos.
